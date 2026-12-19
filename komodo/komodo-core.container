@@ -1,0 +1,22 @@
+# FileName=komodo-core
+[Unit]
+Requires=komodo-documentdb.service
+After=komodo-documentdb.service
+
+[Container]
+Environment=KOMODO_DATABASE_ADDRESS=systemd-komodo-documentdb:10260
+EnvironmentFile=./%N.env
+Image=ghcr.io/moghtech/komodo-core:2
+Network=komodo.network
+PublishPort=9120:9120
+RunInit=true
+Secret=komodo-database-password,type=env,target=KOMODO_DATABASE_PASSWORD
+Secret=komodo-jwt-secret,type=env,target=KOMODO_JWT_SECRET
+Volume=keys:/config/keys
+Volume=/etc/komodo/backups:/backups:Z
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

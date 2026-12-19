@@ -1,0 +1,14 @@
+# FileName=komodo-documentdb
+[Container]
+Environment=USERNAME=admin
+Image=ghcr.io/documentdb/documentdb/documentdb-local
+Label=komodo.skip
+Network=komodo.network
+Secret=komodo-database-password,type=env,target=PASSWORD
+Volume=documentdb-data:/data
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

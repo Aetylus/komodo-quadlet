@@ -1,0 +1,21 @@
+# FileName=komodo-periphery
+[Unit]
+Requires=komodo-core.service
+After=komodo-core.service
+
+[Container]
+EnvironmentFile=./%N.env
+Image=ghcr.io/moghtech/komodo-periphery:2
+Network=komodo.network
+PodmanArgs=--privileged
+RunInit=true
+Volume=keys:/config/keys
+Volume=/var/run/podman/podman.sock:/var/run/docker.sock:Z
+Volume=/proc:/proc
+Volume=/etc/komodo:/etc/komodo:Z
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target
