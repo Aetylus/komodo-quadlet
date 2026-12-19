@@ -1,5 +1,6 @@
-# FileName=komodo-documentdb
+# FileName=documentdb
 [Container]
+ContainerName=komodo-%N
 Environment=USERNAME=admin
 Image=ghcr.io/documentdb/documentdb/documentdb-local
 Label=komodo.skip

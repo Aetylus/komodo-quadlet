@@ -4,6 +4,7 @@ Requires=komodo-core.service
 After=komodo-core.service
 
 [Container]
+ContainerName=komodo-%N
 EnvironmentFile=./%N.env
 Image=ghcr.io/moghtech/komodo-periphery:2
 Network=komodo.network

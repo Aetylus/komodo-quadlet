@@ -38,7 +38,7 @@ $ systemctl start komodo-periphery
 * This is a proof-of-concept to assist in adding Quadlet support to Komodo. References:
     * [moghtech/komodo/issues/684](https://github.com/moghtech/komodo/issues/684)
     * [my original comment in the issue](https://github.com/moghtech/komodo/issues/684#issuecomment-7855893763)
-* You may have to restart `systemd-komodo-core` for it to accept the initial periphery key
+* You may have to restart `komodo-core` for it to accept the initial periphery key
 * The `.env` files are based off the `.env` files for Komodo's `compose` setup, with slight modifications to support
 Quadlets
   * `komodo-core.env`: [moghtech/komodo/compose/core.env](https://raw.githubusercontent.com/moghtech/komodo/main/compose/core.env)

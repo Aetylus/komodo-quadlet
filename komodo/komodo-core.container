@@ -1,10 +1,11 @@
 # FileName=komodo-core
 [Unit]
-Requires=komodo-documentdb.service
-After=komodo-documentdb.service
+Requires=documentdb.service
+After=documentdb.service
 
 [Container]
-Environment=KOMODO_DATABASE_ADDRESS=systemd-komodo-documentdb:10260
+ContainerName=komodo-%N
+Environment=KOMODO_DATABASE_ADDRESS=komodo-documentdb:10260
 EnvironmentFile=./%N.env
 Image=ghcr.io/moghtech/komodo-core:2
 Network=komodo.network
