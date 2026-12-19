@@ -21,7 +21,7 @@ $ read -p "KOMODO_JWT_SECRET: " -s secret && printf $secret | podman secret crea
 
 3. Modify the environment files (`komodo-core.env`, `komodo-periphery.env`) for your installation.
 
-4. Install quadlet
+4. Install quadlet:
 
 ```sh
 $ podman quadlet install --application komodo komodo/
