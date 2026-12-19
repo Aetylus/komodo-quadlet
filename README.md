@@ -30,7 +30,7 @@ $ podman quadlet install --application komodo komodo/
 5. Start `komodo-periphery` service:
 
 ```sh
-$ systemctl start komodo-periphery
+$ systemctl start komodo-pod
 ```
 
 ## Notes

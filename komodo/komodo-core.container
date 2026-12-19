@@ -5,11 +5,10 @@ After=documentdb.service
 
 [Container]
 ContainerName=komodo-%N
-Environment=KOMODO_DATABASE_ADDRESS=komodo-documentdb:10260
+Environment=KOMODO_DATABASE_ADDRESS=localhost:10260
 EnvironmentFile=./%N.env
 Image=ghcr.io/moghtech/komodo-core:2
-Network=komodo.network
-PublishPort=9120:9120
+Pod=komodo.pod
 RunInit=true
 Secret=komodo-database-password,type=env,target=KOMODO_DATABASE_PASSWORD
 Secret=komodo-jwt-secret,type=env,target=KOMODO_JWT_SECRET
