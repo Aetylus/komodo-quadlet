@@ -27,7 +27,7 @@ $ read -p "KOMODO_JWT_SECRET: " -s secret && printf $secret | podman secret crea
 $ podman quadlet install --application komodo komodo/
 ```
 
-5. Start `komodo-periphery` service:
+5. Start `komodo-pod` service:
 
 ```sh
 $ systemctl start komodo-pod
