@@ -1,4 +1,3 @@
-# FileName=documentdb
 [Container]
 ContainerName=komodo-%N
 Environment=USERNAME=admin

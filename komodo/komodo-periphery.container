@@ -1,4 +1,3 @@
-# FileName=komodo-periphery
 [Unit]
 Requires=komodo-core.service
 After=komodo-core.service
