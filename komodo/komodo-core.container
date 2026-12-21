@@ -1,6 +1,6 @@
 [Unit]
-Requires=documentdb.service
-After=documentdb.service
+Requires=documentdb@komodo.service
+After=documentdb@komodo.service
 
 [Container]
 ContainerName=komodo-%N
