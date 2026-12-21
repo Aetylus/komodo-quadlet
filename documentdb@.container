@@ -2,7 +2,6 @@
 Environment=USERNAME=admin
 Image=ghcr.io/documentdb/documentdb/documentdb-local
 Label=komodo.skip
-Pod=komodo.pod
 Volume=documentdb-%i-data:/data
 
 [Service]
