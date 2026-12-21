@@ -44,3 +44,5 @@ $ systemctl start komodo-pod
 Quadlets
   * `komodo-core.env`: [moghtech/komodo/compose/core.env](https://raw.githubusercontent.com/moghtech/komodo/main/compose/core.env)
   * `komodo-periphery.env`: [moghtech/komodo/compose/periphery.env](https://raw.githubusercontent.com/moghtech/komodo/main/compose/periphery.env)
+* While `podman quadlet install` supports downloading files from a URL, there doesn't seem to be a way to download a
+  whole directory which is needed for `--application`
